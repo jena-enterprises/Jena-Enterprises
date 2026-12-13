@@ -1,0 +1,1526 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jena Enterprises – Engineers & Contractors | Construction Company in Hyderabad</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Jena Enterprises – Engineers & Contractors in Tellapur, R.C. Puram, Hyderabad. Experienced in Civil Construction, Institutional & Commercial Projects (CARO Hyderabad, ICAI Bhawan Noida), External MEP & Plumbing Works (Elemental Village), Waterproofing, and Residential Construction.">
+    <meta name="keywords" content="Jena Enterprises, Engineers and Contractors Hyderabad, CARO Project Hyderabad AAI, ICAI Bhawan Noida NBCC, Elemental Village External MEP, Civil Construction Tellapur, Plumbing Works Hyderabad, Waterproofing Contractors Hyderabad">
+    <meta name="author" content="Jena Enterprises">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Social Meta -->
+    <meta property="og:title" content="Jena Enterprises – Engineers & Contractors">
+    <meta property="og:description" content="Building with Trust, Delivering with Quality. Premier Civil, Institutional, Residential, Commercial, and MEP Contracting firm in Hyderabad.">
+    <meta property="og:type" content="website">
+
+    <!-- Structured Data (JSON-LD) for Local & Corporate SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "GeneralContractor",
+      "name": "Jena Enterprises – Engineers & Contractors",
+      "description": "Building with Trust, Delivering with Quality. Leading Civil Construction, Plumbing & External MEP Works, Waterproofing, Residential, and Commercial Contracting firm in Hyderabad.",
+      "telephone": "+919542523136",
+      "email": "enterprisesjj33@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "H.No. 25-66, JP Colony, Tellapur Village, R.C. Puram",
+        "addressLocality": "Hyderabad",
+        "addressRegion": "Telangana",
+        "addressCountry": "IN"
+      },
+      "areaServed": "Hyderabad, Telangana & Pan-India"
+    }
+    </script>
+
+    <!-- Google Fonts: Montserrat & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome 6 Free Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            950: '#060F1E',
+                            900: '#0A192F',
+                            800: '#112240',
+                            700: '#1D3557',
+                        },
+                        gold: {
+                            400: '#E5C158',
+                            500: '#D4AF37',
+                            600: '#C59B27',
+                        },
+                        slate: {
+                            50: '#F8FAFC',
+                        }
+                    },
+                    fontFamily: {
+                        heading: ['Montserrat', 'sans-serif'],
+                        body: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'gold': '0 10px 30px -5px rgba(212, 175, 55, 0.28)',
+                        'corporate': '0 20px 40px -15px rgba(10, 25, 47, 0.14)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Corporate Styles & Smooth Animations */
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: #1E293B;
+            background-color: #FFFFFF;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6, .font-heading {
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        /* Hero Parallax / Fallback Gradient */
+        .hero-bg {
+            background-color: #0A192F;
+            background-image: 
+                linear-gradient(135deg, rgba(6, 15, 30, 0.93) 0%, rgba(10, 25, 47, 0.85) 55%, rgba(17, 34, 64, 0.80) 100%),
+                url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1920&q=85');
+            background-size: cover;
+            background-position: center;
+            background-attachment: scroll;
+        }
+
+        @media (min-width: 1024px) {
+            .hero-bg {
+                background-attachment: fixed;
+            }
+        }
+
+        /* Architectural Grid Subtle Pattern */
+        .blueprint-pattern {
+            background-image: radial-gradient(rgba(212, 175, 55, 0.15) 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+
+        /* Gold Shimmer & Hover Effects */
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #E5C158 0%, #D4AF37 50%, #F3D98B 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .gold-btn {
+            background: linear-gradient(135deg, #D4AF37 0%, #E5C158 50%, #C59B27 100%);
+            color: #0A192F;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .gold-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 24px -6px rgba(212, 175, 55, 0.45);
+            filter: brightness(1.05);
+        }
+
+        /* Nav Link Gold Underline */
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 0;
+            background-color: #D4AF37;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        /* Scroll Reveal Animation Classes */
+        .reveal {
+            opacity: 0;
+            transform: translateY(26px);
+            transition: opacity 0.75s ease-out, transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .reveal-delay-1 { transition-delay: 0.1s; }
+        .reveal-delay-2 { transition-delay: 0.2s; }
+        .reveal-delay-3 { transition-delay: 0.3s; }
+
+        /* Service & Project Card Hover Lift */
+        .service-card, .project-card {
+            transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .service-card:hover, .project-card:hover {
+            transform: translateY(-7px);
+            border-color: #D4AF37;
+        }
+
+        /* Floating WhatsApp Pulse */
+        @keyframes pulse-ring {
+            0% { transform: scale(0.95); opacity: 0.7; }
+            70% { transform: scale(1.35); opacity: 0; }
+            100% { transform: scale(1.35); opacity: 0; }
+        }
+        .whatsapp-pulse::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 9999px;
+            background-color: #25D366;
+            z-index: -1;
+            animation: pulse-ring 2.2s infinite;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 9px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0A192F;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D4AF37;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #E5C158;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold-500 selection:text-navy-900">
+
+    <!-- ==================== TOP CORPORATE BAR ==================== -->
+    <div class="bg-navy-950 text-slate-300 text-xs sm:text-sm border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap justify-between items-center gap-2">
+            <div class="flex items-center space-x-4 sm:space-x-6">
+                <a href="tel:+919542523136" class="flex items-center hover:text-gold-400 transition-colors">
+                    <i class="fa-solid fa-phone text-gold-500 mr-2"></i>
+                    <span class="font-medium">+91 95425 23136</span>
+                </a>
+                <a href="mailto:enterprisesjj33@gmail.com" class="hidden sm:flex items-center hover:text-gold-400 transition-colors">
+                    <i class="fa-solid fa-envelope text-gold-500 mr-2"></i>
+                    <span>enterprisesjj33@gmail.com</span>
+                </a>
+            </div>
+            <div class="flex items-center space-x-4">
+                <span class="hidden md:inline-flex items-center text-slate-400">
+                    <i class="fa-solid fa-location-dot text-gold-500 mr-1.5"></i>
+                    Tellapur, R.C. Puram, Hyderabad
+                </span>
+                <a href="https://wa.me/919542523136?text=Hello%20Jena%20Enterprises,%20I%20would%20like%20to%20enquire%20about%20your%20engineering%20and%20construction%20services." 
+                   target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center text-emerald-400 hover:text-emerald-300 font-semibold transition-colors">
+                    <i class="fa-brands fa-whatsapp text-base mr-1.5"></i>
+                    <span>WhatsApp Desk</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== STICKY HEADER & NAVIGATION ==================== -->
+    <header id="navbar" class="sticky top-0 z-50 bg-navy-900/95 backdrop-blur-md border-b border-gold-500/25 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                
+                <!-- Custom Geometric Architectural SVG Monogram Logo -->
+                <a href="#home" class="flex items-center space-x-3 group focus:outline-none">
+                    <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-navy-800 border border-gold-500/50 flex items-center justify-center shadow-lg group-hover:border-gold-400 transition-all">
+                        <svg class="w-7 h-7 sm:w-8 sm:h-8" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <!-- Outer Structural Frame -->
+                            <path d="M8 40V14L24 6L40 14V40" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <!-- High-Rise Pillar Left -->
+                            <path d="M15 40V20L24 15.5" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <!-- High-Rise Pillar Right -->
+                            <path d="M33 40V20L24 15.5" stroke="#E5C158" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <!-- Monogram J-Beam -->
+                            <path d="M24 15.5V33C24 35.5 22 37 19.5 37H18" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round"/>
+                            <!-- Base Foundation Line -->
+                            <path d="M4 40H44" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block font-heading font-extrabold text-lg sm:text-xl tracking-wider text-white leading-none">
+                            JENA <span class="text-gold-500">ENTERPRISES</span>
+                        </span>
+                        <span class="block text-[10px] sm:text-[11px] font-semibold tracking-[0.22em] text-slate-300 uppercase mt-1">
+                            Engineers &amp; Contractors
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center space-x-8" aria-label="Main Navigation">
+                    <a href="#home" class="nav-link text-sm font-semibold text-white hover:text-gold-400 transition-colors">Home</a>
+                    <a href="#about" class="nav-link text-sm font-semibold text-slate-200 hover:text-gold-400 transition-colors">About Us</a>
+                    <a href="#projects" class="nav-link text-sm font-semibold text-slate-200 hover:text-gold-400 transition-colors">Projects</a>
+                    <a href="#services" class="nav-link text-sm font-semibold text-slate-200 hover:text-gold-400 transition-colors">Services</a>
+                    <a href="#why-us" class="nav-link text-sm font-semibold text-slate-200 hover:text-gold-400 transition-colors">Why Us</a>
+                    <a href="#contact" class="nav-link text-sm font-semibold text-slate-200 hover:text-gold-400 transition-colors">Contact</a>
+                </nav>
+
+                <!-- Desktop CTA Buttons -->
+                <div class="hidden lg:flex items-center space-x-3">
+                    <a href="tel:+919542523136" class="px-4 py-2.5 rounded-lg border border-gold-500/50 text-gold-400 hover:bg-gold-500/10 text-sm font-semibold transition-all">
+                        <i class="fa-solid fa-phone-volume mr-1.5"></i> Call Now
+                    </a>
+                    <a href="#contact" class="gold-btn px-5 py-2.5 rounded-lg text-sm font-bold tracking-wide shadow-md">
+                        Get Free Quote
+                    </a>
+                </div>
+
+                <!-- Mobile Hamburger Menu Button -->
+                <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" aria-expanded="false"
+                        class="lg:hidden p-2.5 rounded-lg text-white hover:text-gold-400 hover:bg-navy-800 border border-white/10 focus:outline-none">
+                    <i id="menu-icon" class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-navy-900 border-t border-gold-500/20 px-4 pt-3 pb-6 space-y-2 shadow-2xl">
+            <a href="#home" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-semibold text-white hover:bg-navy-800 hover:text-gold-400">Home</a>
+            <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-semibold text-slate-200 hover:bg-navy-800 hover:text-gold-400">About Us</a>
+            <a href="#projects" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-semibold text-slate-200 hover:bg-navy-800 hover:text-gold-400">Featured Projects</a>
+            <a href="#services" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-semibold text-slate-200 hover:bg-navy-800 hover:text-gold-400">Services</a>
+            <a href="#why-us" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-semibold text-slate-200 hover:bg-navy-800 hover:text-gold-400">Why Choose Us</a>
+            <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-semibold text-slate-200 hover:bg-navy-800 hover:text-gold-400">Contact &amp; Enquiry</a>
+            
+            <div class="pt-4 grid grid-cols-2 gap-3 border-t border-white/10">
+                <a href="tel:+919542523136" class="flex items-center justify-center py-3 px-4 rounded-xl bg-navy-800 border border-gold-500/40 text-gold-400 font-bold text-sm">
+                    <i class="fa-solid fa-phone mr-2"></i> Call Now
+                </a>
+                <a href="https://wa.me/919542523136?text=Hello%20Jena%20Enterprises,%20I%20would%20like%20to%20enquire%20about%20a%20construction%20project." 
+                   target="_blank" rel="noopener noreferrer"
+                   class="flex items-center justify-center py-3 px-4 rounded-xl bg-emerald-600 text-white font-bold text-sm">
+                    <i class="fa-brands fa-whatsapp text-lg mr-2"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="hero-bg relative min-h-[88vh] flex items-center text-white overflow-hidden">
+        <!-- Decorative Architectural Corner Accents -->
+        <div class="absolute top-0 right-0 w-96 h-96 bg-gold-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-80 h-80 bg-blue-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 relative z-10 w-full">
+            <div class="max-w-3xl">
+                <!-- Corporate Badge -->
+                <div class="inline-flex items-center space-x-2 px-4 py-2 rounded-full bg-navy-800/90 border border-gold-500/40 mb-6 reveal">
+                    <span class="w-2 h-2 rounded-full bg-gold-500 animate-ping"></span>
+                    <span class="text-xs sm:text-sm font-heading font-bold tracking-[0.18em] text-gold-400 uppercase">
+                        Engineers &amp; Contractors &bull; Hyderabad
+                    </span>
+                </div>
+
+                <!-- Mandatory Homepage Headline -->
+                <h1 class="font-heading font-extrabold text-3xl sm:text-5xl lg:text-6xl leading-[1.15] tracking-tight text-white mb-6 reveal reveal-delay-1">
+                    Building with <span class="gold-gradient-text">Trust</span>,<br>
+                    Delivering with <span class="gold-gradient-text">Quality.</span>
+                </h1>
+
+                <!-- Corporate Value Proposition -->
+                <p class="text-base sm:text-lg lg:text-xl text-slate-200 leading-relaxed mb-9 max-w-2xl reveal reveal-delay-2">
+                    Jena Enterprises delivers high-precision civil engineering, institutional &amp; commercial infrastructure, turnkey residential construction, external MEP &amp; plumbing works, and scientific waterproofing across Hyderabad and major national landmarks.
+                </p>
+
+                <!-- Primary & Secondary Action Buttons -->
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 reveal reveal-delay-3">
+                    <a href="#projects" class="gold-btn px-7 py-4 rounded-xl font-heading font-bold text-sm sm:text-base text-center flex items-center justify-center shadow-gold">
+                        <span>Explore Executed Projects</span>
+                        <i class="fa-solid fa-arrow-right ml-2.5"></i>
+                    </a>
+                    
+                    <a href="https://wa.me/919542523136?text=Hello%20Jena%20Enterprises,%20I%20would%20like%20to%20enquire%20about%20a%20construction%20project." 
+                       target="_blank" rel="noopener noreferrer"
+                       class="px-7 py-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-heading font-bold text-sm sm:text-base text-center flex items-center justify-center transition-all shadow-lg hover:-translate-y-0.5">
+                        <i class="fa-brands fa-whatsapp text-xl mr-2.5"></i>
+                        <span>Chat on WhatsApp</span>
+                    </a>
+
+                    <a href="tel:+919542523136" 
+                       class="px-6 py-4 rounded-xl bg-white/10 hover:bg-white/15 backdrop-blur-sm border border-white/25 text-white font-heading font-semibold text-sm sm:text-base text-center flex items-center justify-center transition-all">
+                        <i class="fa-solid fa-phone text-gold-400 mr-2.5"></i>
+                        <span>9542523136</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Corporate Credentials & Client Strip -->
+            <div class="mt-14 sm:mt-20 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 pt-8 border-t border-white/15 reveal reveal-delay-3">
+                <div class="bg-navy-800/70 backdrop-blur-md border border-white/10 rounded-2xl p-5">
+                    <div class="text-xl sm:text-2xl font-heading font-extrabold text-gold-400">AAI &amp; NBCC</div>
+                    <div class="text-xs sm:text-sm font-semibold text-white mt-1">Institutional Pedigree</div>
+                    <div class="text-xs text-slate-400 mt-0.5">CARO Hyderabad &amp; ICAI Bhawan Noida</div>
+                </div>
+                <div class="bg-navy-800/70 backdrop-blur-md border border-white/10 rounded-2xl p-5">
+                    <div class="text-xl sm:text-2xl font-heading font-extrabold text-gold-400">Top PMCs</div>
+                    <div class="text-xs sm:text-sm font-semibold text-white mt-1">Global Audit Standards</div>
+                    <div class="text-xs text-slate-400 mt-0.5">Knight Frank, NBCC &amp; Tata Consultancy</div>
+                </div>
+                <div class="bg-navy-800/70 backdrop-blur-md border border-white/10 rounded-2xl p-5">
+                    <div class="text-xl sm:text-2xl font-heading font-extrabold text-gold-400">Turnkey MEP</div>
+                    <div class="text-xs sm:text-sm font-semibold text-white mt-1">Civil, Plumbing &amp; Waterproofing</div>
+                    <div class="text-xs text-slate-400 mt-0.5">End-to-end execution excellence</div>
+                </div>
+                <div class="bg-navy-800/70 backdrop-blur-md border border-white/10 rounded-2xl p-5">
+                    <div class="text-xl sm:text-2xl font-heading font-extrabold text-gold-400">Hyderabad</div>
+                    <div class="text-xs sm:text-sm font-semibold text-white mt-1">Regional Headquarters</div>
+                    <div class="text-xs text-slate-400 mt-0.5">Tellapur, R.C. Puram &amp; IT Corridor</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FEATURED PROJECT PORTFOLIO & GALLERY (AUTHENTIC PROJECTS) ==================== -->
+    <section id="projects" class="py-20 sm:py-28 bg-slate-50 blueprint-pattern border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Header & Filter Controls -->
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-12 gap-6 reveal">
+                <div>
+                    <div class="inline-flex items-center space-x-2 text-gold-600 font-heading font-bold text-xs tracking-[0.2em] uppercase mb-3">
+                        <span class="w-8 h-[2px] bg-gold-500"></span>
+                        <span>Executed Project Track Record</span>
+                    </div>
+                    <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy-900">
+                        Featured Landmark Projects
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base mt-2 max-w-2xl">
+                        Proven execution across aviation infrastructure, institutional landmarks, and large-scale residential external MEP networks under premier PMCs.
+                    </p>
+                </div>
+
+                <!-- Interactive Filter Tabs -->
+                <div class="flex flex-wrap gap-2" role="tablist" aria-label="Project Categories">
+                    <button type="button" data-filter="all" class="filter-btn active px-4 py-2.5 rounded-xl text-xs sm:text-sm font-heading font-bold bg-navy-900 text-gold-400 shadow-sm transition-all">
+                        All Projects (3)
+                    </button>
+                    <button type="button" data-filter="infrastructure" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-heading font-bold bg-white text-slate-700 border border-slate-200 hover:bg-navy-900/5 transition-all">
+                        Infrastructure &amp; Civil
+                    </button>
+                    <button type="button" data-filter="commercial" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-heading font-bold bg-white text-slate-700 border border-slate-200 hover:bg-navy-900/5 transition-all">
+                        Commercial &amp; Institutional
+                    </button>
+                    <button type="button" data-filter="residential-mep" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-heading font-bold bg-white text-slate-700 border border-slate-200 hover:bg-navy-900/5 transition-all">
+                        Residential &amp; MEP
+                    </button>
+                </div>
+            </div>
+
+            <!-- 3 Real Project Cards Grid -->
+            <div id="project-grid" class="grid lg:grid-cols-3 gap-8">
+                
+                <!-- PROJECT 1: CARO Project, Hyderabad (1000159952.jpg) -->
+                <article class="project-item project-card group bg-white rounded-2xl overflow-hidden shadow-corporate border border-slate-200 flex flex-col justify-between cursor-pointer reveal"
+                         data-category="infrastructure commercial"
+                         onclick="openProjectModal(0)">
+                    <div>
+                        <!-- Project Image Container -->
+                        <div class="relative h-64 sm:h-72 overflow-hidden bg-navy-900">
+                            <img src="1000159952.jpg"
+                                 onerror="this.src='https://placehold.co/900x650/0A192F/D4AF37?text=CARO+Project+Hyderabad+(AAI)'"
+                                 alt="CARO Project Hyderabad - Client Airports Authority of India (AAI), PMC Knight Frank"
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-900/20 to-transparent"></div>
+                            
+                            <!-- Category & Timeline Badges -->
+                            <div class="absolute top-4 left-4 right-4 flex items-center justify-between gap-2">
+                                <span class="px-3 py-1 rounded-full bg-gold-500 text-navy-950 text-[11px] font-heading font-extrabold uppercase tracking-wide shadow">
+                                    Infrastructure &amp; Civil
+                                </span>
+                                <span class="px-3 py-1 rounded-full bg-navy-900/90 border border-gold-500/40 text-gold-400 text-[11px] font-heading font-bold">
+                                    2021 – 2022
+                                </span>
+                            </div>
+
+                            <!-- Bottom Overlay Location & Zoom Icon -->
+                            <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-white">
+                                <span class="text-xs font-semibold flex items-center">
+                                    <i class="fa-solid fa-location-dot text-gold-400 mr-1.5"></i> Hyderabad, Telangana
+                                </span>
+                                <span class="w-8 h-8 rounded-full bg-gold-500 text-navy-950 flex items-center justify-center shadow-md group-hover:scale-110 transition-transform">
+                                    <i class="fa-solid fa-expand text-xs"></i>
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Project Details Body -->
+                        <div class="p-6">
+                            <span class="text-[11px] font-heading font-bold tracking-widest text-gold-600 uppercase">Project 01 &bull; Aviation Infrastructure</span>
+                            <h3 class="font-heading font-extrabold text-xl text-navy-900 mt-1 mb-4 group-hover:text-gold-600 transition-colors">
+                                CARO Project – Hyderabad
+                            </h3>
+
+                            <!-- Structured Corporate Metadata -->
+                            <div class="space-y-2.5 text-xs bg-slate-50 p-4 rounded-xl border border-slate-200/80">
+                                <div class="flex justify-between gap-2 border-b border-slate-200/70 pb-2">
+                                    <span class="text-slate-500 font-semibold">Client:</span>
+                                    <span class="text-navy-900 font-bold text-right">Airports Authority of India (AAI)</span>
+                                </div>
+                                <div class="flex justify-between gap-2 border-b border-slate-200/70 pb-2">
+                                    <span class="text-slate-500 font-semibold">Principal Contractor:</span>
+                                    <span class="text-navy-900 font-bold text-right">Dee Vee Projects Limited</span>
+                                </div>
+                                <div class="flex justify-between gap-2">
+                                    <span class="text-slate-500 font-semibold">PMC:</span>
+                                    <span class="text-gold-600 font-extrabold text-right">Knight Frank</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="px-6 pb-6">
+                        <div class="w-full py-2.5 px-4 rounded-xl bg-navy-900 group-hover:bg-gold-500 text-white group-hover:text-navy-950 font-heading font-bold text-xs uppercase tracking-wider transition-colors flex items-center justify-between">
+                            <span>View Project Specifications</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PROJECT 2: ICAI Bhawan, Noida U.P. (1000159953.jpg) -->
+                <article class="project-item project-card group bg-white rounded-2xl overflow-hidden shadow-corporate border border-slate-200 flex flex-col justify-between cursor-pointer reveal reveal-delay-1"
+                         data-category="commercial infrastructure"
+                         onclick="openProjectModal(1)">
+                    <div>
+                        <!-- Project Image Container -->
+                        <div class="relative h-64 sm:h-72 overflow-hidden bg-navy-900">
+                            <img src="1000159953.jpg"
+                                 onerror="this.src='https://placehold.co/900x650/0A192F/D4AF37?text=ICAI+Bhawan+Noida+(NBCC)'"
+                                 alt="ICAI Bhawan Noida U.P. - Client and PMC NBCC, Principal Contractor Dee Vee Projects Limited"
+                                 class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-900/20 to-transparent"></div>
+                            
+                            <!-- Category Badge -->
+                            <div class="absolute top-4 left-4 right-4 flex items-center justify-between gap-2">
+                                <span class="px-3 py-1 rounded-full bg-gold-500 text-navy-950 text-[11px] font-heading font-extrabold uppercase tracking-wide shadow">
+                                    Institutional &amp; Commercial
+                                </span>
+                                <span class="px-3 py-1 rounded-full bg-navy-900/90 border border-gold-500/40 text-gold-400 text-[11px] font-heading font-bold">
+                                    NBCC Project
+                                </span>
+                            </div>
+
+                            <!-- Bottom Overlay Location & Zoom Icon -->
+                            <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-white">
+                                <span class="text-xs font-semibold flex items-center">
+                                    <i class="fa-solid fa-location-dot text-gold-400 mr-1.5"></i> Noida, Uttar Pradesh
+                                </span>
+                                <span class="w-8 h-8 rounded-full bg-gold-500 text-navy-950 flex items-center justify-center shadow-md group-hover:scale-110 transition-transform">
+                                    <i class="fa-solid fa-expand text-xs"></i>
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Project Details Body -->
+                        <div class="p-6">
+                            <span class="text-[11px] font-heading font-bold tracking-widest text-gold-600 uppercase">Project 02 &bull; Institutional Landmark</span>
+                            <h3 class="font-heading font-extrabold text-xl text-navy-900 mt-1 mb-4 group-hover:text-gold-600 transition-colors">
+                                ICAI Bhawan – Noida, U.P.
+                            </h3>
+
+                            <!-- Structured Corporate Metadata -->
+                            <div class="space-y-2.5 text-xs bg-slate-50 p-4 rounded-xl border border-slate-200/80">
+                                <div class="flex justify-between gap-2 border-b border-slate-200/70 pb-2">
+                                    <span class="text-slate-500 font-semibold">Client &amp; PMC:</span>
+                                    <span class="text-gold-600 font-extrabold text-right">NBCC (India) Limited</span>
+                                </div>
+                                <div class="flex justify-between gap-2 border-b border-slate-200/70 pb-2">
+                                    <span class="text-slate-500 font-semibold">Principal Contractor:</span>
+                                    <span class="text-navy-900 font-bold text-right">Dee Vee Projects Limited</span>
+                                </div>
+                                <div class="flex justify-between gap-2">
+                                    <span class="text-slate-500 font-semibold">Facility:</span>
+                                    <span class="text-navy-900 font-bold text-right">The Institute of Chartered Accountants of India</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="px-6 pb-6">
+                        <div class="w-full py-2.5 px-4 rounded-xl bg-navy-900 group-hover:bg-gold-500 text-white group-hover:text-navy-950 font-heading font-bold text-xs uppercase tracking-wider transition-colors flex items-center justify-between">
+                            <span>View Project Specifications</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PROJECT 3: Elemental Village External MEP Work (1000159954.jpg) -->
+                <article class="project-item project-card group bg-white rounded-2xl overflow-hidden shadow-corporate border border-slate-200 flex flex-col justify-between cursor-pointer reveal reveal-delay-2"
+                         data-category="residential-mep"
+                         onclick="openProjectModal(2)">
+                    <div>
+                        <!-- Project Image Container -->
+                        <div class="relative h-64 sm:h-72 overflow-hidden bg-navy-900">
+                            <img src="1000159954.jpg"
+                                 onerror="this.src='https://placehold.co/900x650/0A192F/D4AF37?text=Elemental+Village+External+MEP'"
+                                 alt="Elemental Village External MEP Work - Client Elemental Realty, PMC Tata Consultancy"
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-900/20 to-transparent"></div>
+                            
+                            <!-- Category Badge -->
+                            <div class="absolute top-4 left-4 right-4 flex items-center justify-between gap-2">
+                                <span class="px-3 py-1 rounded-full bg-gold-500 text-navy-950 text-[11px] font-heading font-extrabold uppercase tracking-wide shadow">
+                                    Residential &amp; MEP
+                                </span>
+                                <span class="px-3 py-1 rounded-full bg-navy-900/90 border border-gold-500/40 text-gold-400 text-[11px] font-heading font-bold">
+                                    External MEP
+                                </span>
+                            </div>
+
+                            <!-- Bottom Overlay Location & Zoom Icon -->
+                            <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-white">
+                                <span class="text-xs font-semibold flex items-center">
+                                    <i class="fa-solid fa-location-dot text-gold-400 mr-1.5"></i> Gated Villa Community
+                                </span>
+                                <span class="w-8 h-8 rounded-full bg-gold-500 text-navy-950 flex items-center justify-center shadow-md group-hover:scale-110 transition-transform">
+                                    <i class="fa-solid fa-expand text-xs"></i>
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Project Details Body -->
+                        <div class="p-6">
+                            <span class="text-[11px] font-heading font-bold tracking-widest text-gold-600 uppercase">Project 03 &bull; External MEP &amp; Plumbing</span>
+                            <h3 class="font-heading font-extrabold text-xl text-navy-900 mt-1 mb-4 group-hover:text-gold-600 transition-colors">
+                                Elemental Village – External MEP Work
+                            </h3>
+
+                            <!-- Structured Corporate Metadata -->
+                            <div class="space-y-2.5 text-xs bg-slate-50 p-4 rounded-xl border border-slate-200/80">
+                                <div class="flex justify-between gap-2 border-b border-slate-200/70 pb-2">
+                                    <span class="text-slate-500 font-semibold">Client:</span>
+                                    <span class="text-navy-900 font-bold text-right">Elemental Realty</span>
+                                </div>
+                                <div class="flex justify-between gap-2 border-b border-slate-200/70 pb-2">
+                                    <span class="text-slate-500 font-semibold">PMC:</span>
+                                    <span class="text-gold-600 font-extrabold text-right">Tata Consultancy</span>
+                                </div>
+                                <div class="flex justify-between gap-2">
+                                    <span class="text-slate-500 font-semibold">Scope:</span>
+                                    <span class="text-navy-900 font-bold text-right">External MEP &amp; Infrastructure Works</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="px-6 pb-6">
+                        <div class="w-full py-2.5 px-4 rounded-xl bg-navy-900 group-hover:bg-gold-500 text-white group-hover:text-navy-950 font-heading font-bold text-xs uppercase tracking-wider transition-colors flex items-center justify-between">
+                            <span>View Project Specifications</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT US SECTION ==================== -->
+    <section id="about" class="py-20 sm:py-28 bg-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+                
+                <!-- Left Column: Architectural Imagery & Gold Badge -->
+                <div class="lg:col-span-6 relative reveal">
+                    <div class="relative rounded-2xl overflow-hidden shadow-corporate border-4 border-white">
+                        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1000&q=85" 
+                             onerror="this.src='https://placehold.co/800x600/0A192F/D4AF37?text=Jena+Enterprises+Engineering'"
+                             alt="Architectural Engineering and Structural Planning by Jena Enterprises" 
+                             class="w-full h-[360px] sm:h-[460px] object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-900/70 via-transparent to-transparent"></div>
+                    </div>
+
+                    <!-- Floating Gold Corporate Emblem Card -->
+                    <div class="mt-6 sm:mt-0 sm:absolute sm:-bottom-8 sm:-right-6 bg-navy-900 text-white p-6 rounded-2xl shadow-2xl border-2 border-gold-500 max-w-xs">
+                        <div class="flex items-center space-x-3 mb-2">
+                            <div class="w-10 h-10 rounded-lg bg-gold-500/20 flex items-center justify-center text-gold-400">
+                                <i class="fa-solid fa-compass-drafting text-xl"></i>
+                            </div>
+                            <div>
+                                <p class="font-heading font-bold text-base text-gold-400">PMC-Verified Quality</p>
+                                <p class="text-xs text-slate-300">Certified Contracting Excellence</p>
+                            </div>
+                        </div>
+                        <p class="text-xs text-slate-300 leading-relaxed">
+                            Proven execution under Knight Frank, NBCC, and Tata Consultancy supervision, headquartered in Tellapur, R.C. Puram, Hyderabad.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right Column: Company Story & Core Pillars -->
+                <div class="lg:col-span-6 reveal reveal-delay-1">
+                    <div class="inline-flex items-center space-x-2 text-gold-600 font-heading font-bold text-xs tracking-[0.2em] uppercase mb-3">
+                        <span class="w-8 h-[2px] bg-gold-500"></span>
+                        <span>About Jena Enterprises</span>
+                    </div>
+
+                    <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy-900 leading-tight mb-6">
+                        Engineering Landmarks Built for Generations
+                    </h2>
+
+                    <p class="text-slate-600 text-base sm:text-lg leading-relaxed mb-5">
+                        <strong class="text-navy-900">Jena Enterprises – Engineers &amp; Contractors</strong> is a premier civil engineering, MEP, and construction firm based in Tellapur, R.C. Puram, Hyderabad. Our portfolio spans prestigious national projects for AAI, NBCC, Dee Vee Projects Limited, and Elemental Realty.
+                    </p>
+
+                    <p class="text-slate-600 text-base leading-relaxed mb-8">
+                        From foundational civil construction and institutional buildings to external MEP networks, plumbing works, scientific waterproofing, and custom residential &amp; commercial developments, every project is delivered with strict adherence to IS-Code engineering and PMC quality benchmarks.
+                    </p>
+
+                    <!-- 4 Key Pillars Grid -->
+                    <div class="grid sm:grid-cols-2 gap-4 mb-8">
+                        <div class="flex items-start space-x-3 p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                            <i class="fa-solid fa-shield-halved text-gold-600 text-xl mt-0.5"></i>
+                            <div>
+                                <h3 class="font-heading font-bold text-navy-900 text-sm">Structural Integrity</h3>
+                                <p class="text-xs text-slate-600 mt-1">Grade-certified steel, concrete &amp; engineered foundations.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3 p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                            <i class="fa-solid fa-file-contract text-gold-600 text-xl mt-0.5"></i>
+                            <div>
+                                <h3 class="font-heading font-bold text-navy-900 text-sm">PMC-Grade Compliance</h3>
+                                <p class="text-xs text-slate-600 mt-1">Experienced working with Knight Frank, NBCC &amp; TCE.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3 p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                            <i class="fa-solid fa-helmet-safety text-gold-600 text-xl mt-0.5"></i>
+                            <div>
+                                <h3 class="font-heading font-bold text-navy-900 text-sm">Expert Supervision</h3>
+                                <p class="text-xs text-slate-600 mt-1">Dedicated site engineers ensuring daily QA/QC checks.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3 p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                            <i class="fa-solid fa-clock-rotate-left text-gold-600 text-xl mt-0.5"></i>
+                            <div>
+                                <h3 class="font-heading font-bold text-navy-900 text-sm">Timely Handover</h3>
+                                <p class="text-xs text-slate-600 mt-1">Disciplined milestone scheduling from excavation to keys.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-4">
+                        <a href="#services" class="px-6 py-3.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-heading font-bold text-sm transition-all shadow-md">
+                            Explore Our Services
+                        </a>
+                        <a href="mailto:enterprisesjj33@gmail.com" class="inline-flex items-center text-navy-900 hover:text-gold-600 font-semibold text-sm transition-colors">
+                            <i class="fa-solid fa-envelope text-gold-500 mr-2"></i>
+                            enterprisesjj33@gmail.com
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CORE SERVICES SECTION ==================== -->
+    <section id="services" class="py-20 sm:py-28 bg-slate-50 blueprint-pattern border-y border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Heading -->
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <div class="inline-flex items-center space-x-2 text-gold-600 font-heading font-bold text-xs tracking-[0.2em] uppercase mb-3">
+                    <span class="w-8 h-[2px] bg-gold-500"></span>
+                    <span>Our Core Capabilities</span>
+                    <span class="w-8 h-[2px] bg-gold-500"></span>
+                </div>
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy-900 mb-4">
+                    Comprehensive Engineering &amp; Construction Solutions
+                </h2>
+                <p class="text-slate-600 text-base sm:text-lg">
+                    Delivering specialized contracting services tailored to residential homeowners, commercial developers, and institutional enterprises across Hyderabad and India.
+                </p>
+            </div>
+
+            <!-- 6 Services Cards Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Service 1: Civil Construction -->
+                <article class="service-card bg-white rounded-2xl p-8 shadow-corporate border border-slate-200/90 flex flex-col justify-between reveal">
+                    <div>
+                        <div class="w-14 h-14 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center text-2xl mb-6 shadow-md">
+                            <i class="fa-solid fa-trowel-bricks"></i>
+                        </div>
+                        <span class="text-xs font-heading font-bold tracking-wider text-gold-600 uppercase">01 &bull; Core Infrastructure</span>
+                        <h3 class="font-heading font-bold text-xl text-navy-900 mt-1 mb-3">Civil Construction</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Complete structural RCC frameworks, earthwork excavation, foundation engineering, retaining walls, brickwork, plastering, and heavy-duty structural concrete works built to strict engineering tolerances.
+                        </p>
+                    </div>
+                    <button type="button" onclick="selectServiceAndScroll('Civil Construction')" 
+                            class="w-full py-3 px-4 rounded-xl bg-slate-50 hover:bg-navy-900 text-navy-900 hover:text-gold-400 border border-slate-200 hover:border-navy-900 font-heading font-bold text-xs uppercase tracking-wider transition-all flex items-center justify-between">
+                        <span>Enquire Civil Works</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </article>
+
+                <!-- Service 2: Plumbing Works -->
+                <article class="service-card bg-white rounded-2xl p-8 shadow-corporate border border-slate-200/90 flex flex-col justify-between reveal reveal-delay-1">
+                    <div>
+                        <div class="w-14 h-14 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center text-2xl mb-6 shadow-md">
+                            <i class="fa-solid fa-faucet-drip"></i>
+                        </div>
+                        <span class="text-xs font-heading font-bold tracking-wider text-gold-600 uppercase">02 &bull; Internal &amp; External MEP</span>
+                        <h3 class="font-heading font-bold text-xl text-navy-900 mt-1 mb-3">Plumbing Works</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            End-to-end internal &amp; external MEP piping, concealed CPVC/UPVC/HDPE networks, hydro-pneumatic pressure systems, rainwater harvesting, drainage lines, and sanitaryware installations.
+                        </p>
+                    </div>
+                    <button type="button" onclick="selectServiceAndScroll('Plumbing Works')" 
+                            class="w-full py-3 px-4 rounded-xl bg-slate-50 hover:bg-navy-900 text-navy-900 hover:text-gold-400 border border-slate-200 hover:border-navy-900 font-heading font-bold text-xs uppercase tracking-wider transition-all flex items-center justify-between">
+                        <span>Enquire Plumbing Works</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </article>
+
+                <!-- Service 3: Waterproofing -->
+                <article class="service-card bg-white rounded-2xl p-8 shadow-corporate border border-slate-200/90 flex flex-col justify-between reveal reveal-delay-2">
+                    <div>
+                        <div class="w-14 h-14 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center text-2xl mb-6 shadow-md">
+                            <i class="fa-solid fa-droplet-slash"></i>
+                        </div>
+                        <span class="text-xs font-heading font-bold tracking-wider text-gold-600 uppercase">03 &bull; Structural Protection</span>
+                        <h3 class="font-heading font-bold text-xl text-navy-900 mt-1 mb-3">Waterproofing</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Advanced terrace waterproofing, basement box-type waterproofing, sunken bathroom chemical coatings, expansion joint sealing, and heat-reflective elastomeric membranes for long-term damp protection.
+                        </p>
+                    </div>
+                    <button type="button" onclick="selectServiceAndScroll('Waterproofing')" 
+                            class="w-full py-3 px-4 rounded-xl bg-slate-50 hover:bg-navy-900 text-navy-900 hover:text-gold-400 border border-slate-200 hover:border-navy-900 font-heading font-bold text-xs uppercase tracking-wider transition-all flex items-center justify-between">
+                        <span>Enquire Waterproofing</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </article>
+
+                <!-- Service 4: Engineering & Contracting -->
+                <article class="service-card bg-white rounded-2xl p-8 shadow-corporate border border-slate-200/90 flex flex-col justify-between reveal">
+                    <div>
+                        <div class="w-14 h-14 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center text-2xl mb-6 shadow-md">
+                            <i class="fa-solid fa-compass-drafting"></i>
+                        </div>
+                        <span class="text-xs font-heading font-bold tracking-wider text-gold-600 uppercase">04 &bull; Project Management</span>
+                        <h3 class="font-heading font-bold text-xl text-navy-900 mt-1 mb-3">Engineering &amp; Contracting</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Turnkey general contracting, structural design coordination, BOQ estimation, vendor management, quality auditing, and end-to-end execution for complex civil, MEP, and architectural projects.
+                        </p>
+                    </div>
+                    <button type="button" onclick="selectServiceAndScroll('Engineering & Contracting')" 
+                            class="w-full py-3 px-4 rounded-xl bg-slate-50 hover:bg-navy-900 text-navy-900 hover:text-gold-400 border border-slate-200 hover:border-navy-900 font-heading font-bold text-xs uppercase tracking-wider transition-all flex items-center justify-between">
+                        <span>Enquire Contracting</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </article>
+
+                <!-- Service 5: Residential Construction -->
+                <article class="service-card bg-white rounded-2xl p-8 shadow-corporate border border-slate-200/90 flex flex-col justify-between reveal reveal-delay-1">
+                    <div>
+                        <div class="w-14 h-14 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center text-2xl mb-6 shadow-md">
+                            <i class="fa-solid fa-house-chimney"></i>
+                        </div>
+                        <span class="text-xs font-heading font-bold tracking-wider text-gold-600 uppercase">05 &bull; Bespoke Homes &amp; Villas</span>
+                        <h3 class="font-heading font-bold text-xl text-navy-900 mt-1 mb-3">Residential Construction</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Custom luxury villas, independent duplex homes, gated community residences, and multi-storey apartment buildings crafted with Vastu-compliant layouts, premium flooring, and modern facades.
+                        </p>
+                    </div>
+                    <button type="button" onclick="selectServiceAndScroll('Residential Construction')" 
+                            class="w-full py-3 px-4 rounded-xl bg-slate-50 hover:bg-navy-900 text-navy-900 hover:text-gold-400 border border-slate-200 hover:border-navy-900 font-heading font-bold text-xs uppercase tracking-wider transition-all flex items-center justify-between">
+                        <span>Enquire Residential</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </article>
+
+                <!-- Service 6: Commercial Construction -->
+                <article class="service-card bg-white rounded-2xl p-8 shadow-corporate border border-slate-200/90 flex flex-col justify-between reveal reveal-delay-2">
+                    <div>
+                        <div class="w-14 h-14 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center text-2xl mb-6 shadow-md">
+                            <i class="fa-solid fa-building"></i>
+                        </div>
+                        <span class="text-xs font-heading font-bold tracking-wider text-gold-600 uppercase">06 &bull; Corporate &amp; Institutional</span>
+                        <h3 class="font-heading font-bold text-xl text-navy-900 mt-1 mb-3">Commercial Construction</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Modern office complexes, institutional buildings, aviation &amp; public infrastructure facilities, retail showrooms, and commercial shells engineered for high load capacities and safety compliance.
+                        </p>
+                    </div>
+                    <button type="button" onclick="selectServiceAndScroll('Commercial Construction')" 
+                            class="w-full py-3 px-4 rounded-xl bg-slate-50 hover:bg-navy-900 text-navy-900 hover:text-gold-400 border border-slate-200 hover:border-navy-900 font-heading font-bold text-xs uppercase tracking-wider transition-all flex items-center justify-between">
+                        <span>Enquire Commercial</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== WHY CHOOSE US (DARK NAVY LUXURY BAND) ==================== -->
+    <section id="why-us" class="py-20 sm:py-24 bg-navy-900 text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <div class="inline-flex items-center space-x-2 text-gold-400 font-heading font-bold text-xs tracking-[0.2em] uppercase mb-3">
+                    <span class="w-8 h-[2px] bg-gold-500"></span>
+                    <span>The Jena Advantage</span>
+                    <span class="w-8 h-[2px] bg-gold-500"></span>
+                </div>
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-white mb-4">
+                    Why Leading Clients Trust Jena Enterprises
+                </h2>
+                <p class="text-slate-300 text-base">
+                    We bring international engineering discipline, verified materials, and accountable leadership to every construction site.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-navy-800/80 border border-gold-500/25 rounded-2xl p-6 hover:border-gold-500 transition-all reveal">
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-white mb-2">Certified Materials</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        We use only ISI-marked primary steel, Grade-A cement, branded CPVC/HDPE pipes, and proven waterproofing systems.
+                    </p>
+                </div>
+
+                <div class="bg-navy-800/80 border border-gold-500/25 rounded-2xl p-6 hover:border-gold-500 transition-all reveal reveal-delay-1">
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-user-tie"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-white mb-2">PMC-Experienced Team</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Seasoned civil &amp; MEP engineers experienced in stringent quality audits for Knight Frank, NBCC, and Tata Consultancy.
+                    </p>
+                </div>
+
+                <div class="bg-navy-800/80 border border-gold-500/25 rounded-2xl p-6 hover:border-gold-500 transition-all reveal reveal-delay-2">
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-indian-rupee-sign"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-white mb-2">Transparent Pricing</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Direct material sourcing and efficient site management allow us to offer clear, itemized turnkey estimates.
+                    </p>
+                </div>
+
+                <div class="bg-navy-800/80 border border-gold-500/25 rounded-2xl p-6 hover:border-gold-500 transition-all reveal reveal-delay-3">
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-handshake"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-white mb-2">Post-Handover Support</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Reliable warranty backing on structural, plumbing, external MEP, and waterproofing works for complete peace of mind.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CUSTOMER ENQUIRY FORM & CONTACT HUB ==================== -->
+    <section id="contact" class="py-20 sm:py-28 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <div class="inline-flex items-center space-x-2 text-gold-600 font-heading font-bold text-xs tracking-[0.2em] uppercase mb-3">
+                    <span class="w-8 h-[2px] bg-gold-500"></span>
+                    <span>Start Your Project</span>
+                    <span class="w-8 h-[2px] bg-gold-500"></span>
+                </div>
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy-900 mb-4">
+                    Request a Free Site Visit &amp; Project Estimate
+                </h2>
+                <p class="text-slate-600 text-base">
+                    Connect directly with our engineering team via phone, WhatsApp, email, or submit your project details below.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-10 items-start">
+                
+                <!-- Left Column: Direct Contact Cards & Location -->
+                <div class="lg:col-span-5 space-y-5 reveal">
+                    
+                    <!-- Click-to-Call Card -->
+                    <a href="tel:+919542523136" class="block bg-white p-6 rounded-2xl shadow-corporate border border-slate-200/90 hover:border-gold-500 transition-all group">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-14 h-14 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center text-2xl group-hover:scale-105 transition-transform">
+                                <i class="fa-solid fa-phone-volume"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-heading font-bold text-gold-600 uppercase tracking-wider">Direct Phone Line</span>
+                                <p class="font-heading font-extrabold text-xl text-navy-900 mt-0.5">+91 95425 23136</p>
+                                <p class="text-xs text-slate-500 mt-0.5">Tap to call our engineering desk immediately</p>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Direct WhatsApp Card -->
+                    <a href="https://wa.me/919542523136?text=Hello%20Jena%20Enterprises,%20I%20would%20like%20to%20discuss%20a%20construction%20project." 
+                       target="_blank" rel="noopener noreferrer"
+                       class="block bg-white p-6 rounded-2xl shadow-corporate border border-slate-200/90 hover:border-emerald-500 transition-all group">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-14 h-14 rounded-xl bg-emerald-600 text-white flex items-center justify-center text-3xl group-hover:scale-105 transition-transform">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-heading font-bold text-emerald-600 uppercase tracking-wider">Instant WhatsApp Enquiry</span>
+                                <p class="font-heading font-extrabold text-xl text-navy-900 mt-0.5">+91 9542523136</p>
+                                <p class="text-xs text-slate-500 mt-0.5">Share drawings, site photos &amp; get quick quotes</p>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Direct Email Card -->
+                    <a href="mailto:enterprisesjj33@gmail.com?subject=Project%20Enquiry%20-%20Jena%20Enterprises" 
+                       class="block bg-white p-6 rounded-2xl shadow-corporate border border-slate-200/90 hover:border-gold-500 transition-all group">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-14 h-14 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center text-2xl group-hover:scale-105 transition-transform">
+                                <i class="fa-solid fa-envelope-open-text"></i>
+                            </div>
+                            <div class="min-w-0">
+                                <span class="text-xs font-heading font-bold text-gold-600 uppercase tracking-wider">Official Email</span>
+                                <p class="font-heading font-bold text-base sm:text-lg text-navy-900 mt-0.5 truncate">enterprisesjj33@gmail.com</p>
+                                <p class="text-xs text-slate-500 mt-0.5">Send BOQs, tenders &amp; architectural plans</p>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Head Office Address Card -->
+                    <div class="bg-navy-900 text-white p-6 rounded-2xl shadow-corporate border border-gold-500/30">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 rounded-xl bg-gold-500/20 text-gold-400 flex items-center justify-center text-xl shrink-0 mt-1">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-heading font-bold text-gold-400 uppercase tracking-wider">Registered Office</span>
+                                <h3 class="font-heading font-bold text-base text-white mt-1">Jena Enterprises – Engineers &amp; Contractors</h3>
+                                <p class="text-sm text-slate-300 leading-relaxed mt-2">
+                                    H.No. 25-66, JP Colony, Tellapur Village,<br>
+                                    R.C. Puram, Hyderabad,<br>
+                                    Telangana, India.
+                                </p>
+                                <a href="https://maps.google.com/?q=Tellapur+Village+RC+Puram+Hyderabad+Telangana" 
+                                   target="_blank" rel="noopener noreferrer"
+                                   class="inline-flex items-center text-xs font-heading font-bold text-gold-400 hover:text-gold-300 mt-3">
+                                    <span>View on Google Maps</span>
+                                    <i class="fa-solid fa-arrow-up-right-from-square ml-1.5"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Interactive Customer Enquiry Form -->
+                <div class="lg:col-span-7 reveal reveal-delay-1">
+                    <div class="bg-white rounded-2xl p-6 sm:p-10 shadow-corporate border border-slate-200/90">
+                        <h3 class="font-heading font-extrabold text-2xl text-navy-900 mb-2">
+                            Send Us Your Construction Enquiry
+                        </h3>
+                        <p class="text-sm text-slate-500 mb-6">
+                            Fill in your requirements below. Submit directly via WhatsApp for instant response or via Email.
+                        </p>
+
+                        <!-- Notification / Confirmation Box -->
+                        <div id="form-feedback" class="hidden mb-6 p-4 rounded-xl border text-sm font-medium"></div>
+
+                        <form id="enquiry-form" class="space-y-5" novalidate>
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="client-name" class="block text-xs font-heading font-bold text-navy-900 uppercase tracking-wider mb-2">
+                                        Full Name <span class="text-red-500">*</span>
+                                    </label>
+                                    <input type="text" id="client-name" name="name" required placeholder="e.g. Rajesh Kumar"
+                                           class="w-full px-4 py-3.5 rounded-xl bg-slate-50 border border-slate-300 text-navy-900 text-sm focus:outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20 transition-all">
+                                </div>
+
+                                <div>
+                                    <label for="client-phone" class="block text-xs font-heading font-bold text-navy-900 uppercase tracking-wider mb-2">
+                                        Phone / WhatsApp Number <span class="text-red-500">*</span>
+                                    </label>
+                                    <input type="tel" id="client-phone" name="phone" required placeholder="e.g. +91 98480 XXXXX"
+                                           class="w-full px-4 py-3.5 rounded-xl bg-slate-50 border border-slate-300 text-navy-900 text-sm focus:outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20 transition-all">
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="client-email" class="block text-xs font-heading font-bold text-navy-900 uppercase tracking-wider mb-2">
+                                        Email Address (Optional)
+                                    </label>
+                                    <input type="email" id="client-email" name="email" placeholder="e.g. name@example.com"
+                                           class="w-full px-4 py-3.5 rounded-xl bg-slate-50 border border-slate-300 text-navy-900 text-sm focus:outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20 transition-all">
+                                </div>
+
+                                <div>
+                                    <label for="client-service" class="block text-xs font-heading font-bold text-navy-900 uppercase tracking-wider mb-2">
+                                        Select Service <span class="text-red-500">*</span>
+                                    </label>
+                                    <select id="client-service" name="service" required
+                                            class="w-full px-4 py-3.5 rounded-xl bg-slate-50 border border-slate-300 text-navy-900 text-sm focus:outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20 transition-all">
+                                        <option value="Civil Construction">Civil Construction</option>
+                                        <option value="Plumbing Works">Plumbing Works</option>
+                                        <option value="Waterproofing">Waterproofing</option>
+                                        <option value="Engineering & Contracting">Engineering &amp; Contracting</option>
+                                        <option value="Residential Construction">Residential Construction</option>
+                                        <option value="Commercial Construction">Commercial Construction</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="client-location" class="block text-xs font-heading font-bold text-navy-900 uppercase tracking-wider mb-2">
+                                    Project Site Location
+                                </label>
+                                <input type="text" id="client-location" name="location" placeholder="e.g. Tellapur, Gachibowli, R.C. Puram, Kondapur..."
+                                       class="w-full px-4 py-3.5 rounded-xl bg-slate-50 border border-slate-300 text-navy-900 text-sm focus:outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20 transition-all">
+                            </div>
+
+                            <div>
+                                <label for="client-message" class="block text-xs font-heading font-bold text-navy-900 uppercase tracking-wider mb-2">
+                                    Project Details &amp; Area (Sq.Ft) <span class="text-red-500">*</span>
+                                </label>
+                                <textarea id="client-message" name="message" rows="4" required placeholder="Describe your project scope, plot size, number of floors, or MEP/waterproofing/plumbing requirements..."
+                                          class="w-full px-4 py-3.5 rounded-xl bg-slate-50 border border-slate-300 text-navy-900 text-sm focus:outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20 transition-all"></textarea>
+                            </div>
+
+                            <!-- Dual Submission Buttons (Zero Backend Required) -->
+                            <div class="pt-2 grid sm:grid-cols-2 gap-4">
+                                <button type="button" id="submit-whatsapp-btn"
+                                        class="w-full py-4 px-6 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-heading font-bold text-sm flex items-center justify-center shadow-lg transition-all hover:-translate-y-0.5">
+                                    <i class="fa-brands fa-whatsapp text-xl mr-2.5"></i>
+                                    <span>Send via WhatsApp</span>
+                                </button>
+
+                                <button type="submit" id="submit-email-btn"
+                                        class="gold-btn w-full py-4 px-6 rounded-xl font-heading font-bold text-sm flex items-center justify-center shadow-md">
+                                    <i class="fa-solid fa-paper-plane mr-2.5"></i>
+                                    <span>Send Email Enquiry</span>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CORPORATE FOOTER ==================== -->
+    <footer class="bg-navy-950 text-slate-300 border-t border-gold-500/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid md:grid-cols-2 lg:grid-cols-12 gap-10">
+                
+                <!-- Brand Column -->
+                <div class="lg:col-span-4">
+                    <div class="flex items-center space-x-3 mb-5">
+                        <div class="w-11 h-11 rounded-xl bg-navy-800 border border-gold-500/50 flex items-center justify-center">
+                            <svg class="w-7 h-7" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path d="M8 40V14L24 6L40 14V40" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M15 40V20L24 15.5" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M33 40V20L24 15.5" stroke="#E5C158" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M24 15.5V33C24 35.5 22 37 19.5 37H18" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M4 40H44" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="block font-heading font-extrabold text-lg text-white tracking-wider">
+                                JENA <span class="text-gold-500">ENTERPRISES</span>
+                            </span>
+                            <span class="block text-[10px] font-semibold tracking-[0.2em] text-slate-400 uppercase">
+                                Engineers &amp; Contractors
+                            </span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed mb-6">
+                        "Building with Trust, Delivering with Quality." Your trusted partner in Hyderabad and across India for civil engineering, institutional &amp; commercial landmarks, residential construction, external MEP &amp; plumbing, and scientific waterproofing.
+                    </p>
+                    <div class="flex items-center space-x-3">
+                        <a href="tel:+919542523136" aria-label="Call Jena Enterprises" class="w-10 h-10 rounded-lg bg-navy-800 hover:bg-gold-500 text-gold-400 hover:text-navy-950 flex items-center justify-center transition-colors">
+                            <i class="fa-solid fa-phone"></i>
+                        </a>
+                        <a href="https://wa.me/919542523136" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Jena Enterprises" class="w-10 h-10 rounded-lg bg-navy-800 hover:bg-emerald-600 text-emerald-400 hover:text-white flex items-center justify-center transition-colors">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                        </a>
+                        <a href="mailto:enterprisesjj33@gmail.com" aria-label="Email Jena Enterprises" class="w-10 h-10 rounded-lg bg-navy-800 hover:bg-gold-500 text-gold-400 hover:text-navy-950 flex items-center justify-center transition-colors">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Navigation -->
+                <div class="lg:col-span-2">
+                    <h4 class="font-heading font-bold text-sm text-white uppercase tracking-wider mb-5">Quick Links</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#home" class="hover:text-gold-400 transition-colors">Home</a></li>
+                        <li><a href="#projects" class="hover:text-gold-400 transition-colors">Featured Projects</a></li>
+                        <li><a href="#about" class="hover:text-gold-400 transition-colors">About Company</a></li>
+                        <li><a href="#services" class="hover:text-gold-400 transition-colors">Our Services</a></li>
+                        <li><a href="#why-us" class="hover:text-gold-400 transition-colors">Why Choose Us</a></li>
+                        <li><a href="#contact" class="hover:text-gold-400 transition-colors">Request Quote</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services List -->
+                <div class="lg:col-span-3">
+                    <h4 class="font-heading font-bold text-sm text-white uppercase tracking-wider mb-5">Our Services</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#services" onclick="selectServiceAndScroll('Civil Construction')" class="hover:text-gold-400 transition-colors">Civil Construction</a></li>
+                        <li><a href="#services" onclick="selectServiceAndScroll('Plumbing Works')" class="hover:text-gold-400 transition-colors">Plumbing &amp; External MEP Works</a></li>
+                        <li><a href="#services" onclick="selectServiceAndScroll('Waterproofing')" class="hover:text-gold-400 transition-colors">Waterproofing Solutions</a></li>
+                        <li><a href="#services" onclick="selectServiceAndScroll('Engineering & Contracting')" class="hover:text-gold-400 transition-colors">Engineering &amp; Contracting</a></li>
+                        <li><a href="#services" onclick="selectServiceAndScroll('Residential Construction')" class="hover:text-gold-400 transition-colors">Residential Construction</a></li>
+                        <li><a href="#services" onclick="selectServiceAndScroll('Commercial Construction')" class="hover:text-gold-400 transition-colors">Commercial Construction</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="lg:col-span-3">
+                    <h4 class="font-heading font-bold text-sm text-white uppercase tracking-wider mb-5">Contact Details</h4>
+                    <ul class="space-y-4 text-sm">
+                        <li class="flex items-start space-x-3">
+                            <i class="fa-solid fa-location-dot text-gold-500 mt-1"></i>
+                            <span>H.No. 25-66, JP Colony, Tellapur Village, R.C. Puram, Hyderabad, Telangana, India.</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fa-solid fa-phone text-gold-500"></i>
+                            <a href="tel:+919542523136" class="hover:text-gold-400 font-semibold">+91 95425 23136</a>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fa-solid fa-envelope text-gold-500"></i>
+                            <a href="mailto:enterprisesjj33@gmail.com" class="hover:text-gold-400 break-all">enterprisesjj33@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="mt-12 pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400">
+                <p>&copy; <span id="current-year"></span> Jena Enterprises – Engineers &amp; Contractors. All Rights Reserved.</p>
+                <p class="text-gold-400/90 font-medium">Tellapur &bull; R.C. Puram &bull; Hyderabad</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== PROJECT LIGHTBOX MODAL ==================== -->
+    <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-950/90 backdrop-blur-sm p-4 overflow-y-auto" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="bg-white rounded-2xl max-w-2xl w-full overflow-hidden shadow-2xl border border-gold-500/40 my-8">
+            <div class="relative h-64 sm:h-80 bg-navy-900">
+                <img id="modal-image" src="" alt="Project Preview" class="w-full h-full object-cover">
+                <button type="button" onclick="closeProjectModal()" aria-label="Close Modal"
+                        class="absolute top-4 right-4 w-10 h-10 rounded-full bg-navy-900/90 text-white hover:text-gold-400 flex items-center justify-center shadow-lg">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+                <span id="modal-category" class="absolute bottom-4 left-4 px-3 py-1 rounded-full bg-gold-500 text-navy-950 text-xs font-heading font-extrabold uppercase"></span>
+            </div>
+            <div class="p-6 sm:p-8">
+                <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-semibold text-gold-600 mb-1.5">
+                    <span><i class="fa-solid fa-location-dot mr-1.5"></i><span id="modal-location"></span></span>
+                    <span id="modal-timeline" class="px-2.5 py-0.5 rounded bg-navy-900 text-gold-400 font-heading font-bold"></span>
+                </div>
+                <h3 id="modal-title" class="font-heading font-extrabold text-2xl text-navy-900 mb-4"></h3>
+                
+                <!-- Key Stakeholders Grid inside Lightbox -->
+                <div class="grid sm:grid-cols-3 gap-3 mb-5 bg-slate-50 p-4 rounded-xl border border-slate-200 text-xs">
+                    <div>
+                        <span class="block text-slate-500 font-semibold">Client</span>
+                        <span id="modal-client" class="block text-navy-900 font-extrabold mt-0.5"></span>
+                    </div>
+                    <div>
+                        <span class="block text-slate-500 font-semibold">PMC</span>
+                        <span id="modal-pmc" class="block text-gold-600 font-extrabold mt-0.5"></span>
+                    </div>
+                    <div>
+                        <span class="block text-slate-500 font-semibold">Principal Contractor</span>
+                        <span id="modal-contractor" class="block text-navy-900 font-extrabold mt-0.5"></span>
+                    </div>
+                </div>
+
+                <p id="modal-description" class="text-slate-600 text-sm leading-relaxed mb-6"></p>
+                
+                <div class="flex flex-col sm:flex-row gap-3 pt-4 border-t border-slate-200">
+                    <button type="button" id="modal-enquire-btn"
+                            class="gold-btn flex-1 py-3 px-5 rounded-xl font-heading font-bold text-xs sm:text-sm text-center">
+                        Request Similar Project Quote
+                    </button>
+                    <a id="modal-whatsapp-btn" href="#" target="_blank" rel="noopener noreferrer"
+                       class="flex-1 py-3 px-5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-heading font-bold text-xs sm:text-sm text-center flex items-center justify-center">
+                        <i class="fa-brands fa-whatsapp text-base mr-2"></i> Discuss on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== FLOATING WHATSAPP ACTION BUTTON ==================== -->
+    <a href="https://wa.me/919542523136?text=Hello%20Jena%20Enterprises,%20I%20would%20like%20to%20enquire%20about%20a%20construction%20project."
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Chat with Jena Enterprises on WhatsApp"
+       class="whatsapp-pulse fixed bottom-5 right-5 z-40 w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white flex items-center justify-center shadow-2xl transition-transform hover:scale-105">
+        <i class="fa-brands fa-whatsapp text-3xl sm:text-4xl"></i>
+    </a>
+
+    <!-- ==================== INTERACTIVE JAVASCRIPT ==================== -->
+    <script>
+        // Set Current Year in Footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Mobile Navigation Drawer Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            if (isHidden) {
+                mobileMenu.classList.remove('hidden');
+                menuIcon.classList.replace('fa-bars', 'fa-xmark');
+                mobileMenuBtn.setAttribute('aria-expanded', 'true');
+            } else {
+                mobileMenu.classList.add('hidden');
+                menuIcon.classList.replace('fa-xmark', 'fa-bars');
+                mobileMenuBtn.setAttribute('aria-expanded', 'false');
+            }
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.classList.replace('fa-xmark', 'fa-bars');
+                mobileMenuBtn.setAttribute('aria-expanded', 'false');
+            });
+        });
+
+        // Scroll Reveal IntersectionObserver
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // Pre-select Service & Scroll to Enquiry Form
+        function selectServiceAndScroll(serviceName) {
+            const serviceSelect = document.getElementById('client-service');
+            if (serviceSelect) {
+                serviceSelect.value = serviceName;
+            }
+            const contactSection = document.getElementById('contact');
+            if (contactSection) {
+                contactSection.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        // Interactive Project Gallery Filtering
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const projectItems = document.querySelectorAll('.project-item');
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => {
+                    b.classList.remove('active', 'bg-navy-900', 'text-gold-400');
+                    b.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+                });
+                btn.classList.add('active', 'bg-navy-900', 'text-gold-400');
+                btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+
+                const filter = btn.getAttribute('data-filter');
+                projectItems.forEach(item => {
+                    const categories = item.getAttribute('data-category').split(' ');
+                    if (filter === 'all' || categories.includes(filter)) {
+                        item.style.display = 'flex';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Authentic Project Lightbox Modal Data
+        const projectsData = [
+            {
+                title: "CARO Project – Hyderabad",
+                category: "Infrastructure & Civil / Commercial",
+                location: "Hyderabad, Telangana",
+                timeline: "2021 – 2022",
+                client: "Airports Authority of India (AAI)",
+                pmc: "Knight Frank",
+                contractor: "Dee Vee Projects Limited",
+                serviceMatch: "Civil Construction",
+                image: "1000159952.jpg",
+                description: "Major aviation and institutional facility executed in Hyderabad (2021–2022) for the Airports Authority of India (AAI) with principal construction by Dee Vee Projects Limited and Project Management Consultancy by Knight Frank. Executed with high-grade structural civil works, external hardscaping, drainage infrastructure, and commercial finishes."
+            },
+            {
+                title: "ICAI Bhawan – Noida, U.P.",
+                category: "Institutional & Commercial Construction",
+                location: "Noida, Uttar Pradesh",
+                timeline: "Institutional Landmark",
+                client: "NBCC (India) Limited",
+                pmc: "NBCC (India) Limited",
+                contractor: "Dee Vee Projects Limited",
+                serviceMatch: "Commercial Construction",
+                image: "1000159953.jpg",
+                description: "Prestigious multi-storey institutional headquarters for The Institute of Chartered Accountants of India (ICAI Bhawan) in Noida, U.P., under Client & PMC NBCC (India) Limited and principal construction by Dee Vee Projects Limited. Features precision architectural facade fins, structural RCC execution, and institutional-grade MEP services."
+            },
+            {
+                title: "Elemental Village – External MEP Work",
+                category: "Residential & External MEP / Plumbing",
+                location: "Elemental Village Gated Community",
+                timeline: "External MEP Package",
+                client: "Elemental Realty",
+                pmc: "Tata Consultancy",
+                contractor: "Jena Enterprises – Engineers & Contractors",
+                serviceMatch: "Plumbing Works",
+                image: "1000159954.jpg",
+                description: "Comprehensive External MEP (Mechanical, Electrical & Plumbing) infrastructure execution for Elemental Village, developed by Elemental Realty under the Project Management Consultancy of Tata Consultancy. Delivered underground water supply distribution networks, storm-water drainage, sanitary piping lines, and utility chambers."
+            }
+        ];
+
+        const projectModal = document.getElementById('project-modal');
+
+        function openProjectModal(index) {
+            const project = projectsData[index];
+            if (!project) return;
+
+            document.getElementById('modal-image').src = project.image;
+            document.getElementById('modal-category').textContent = project.category;
+            document.getElementById('modal-location').textContent = project.location;
+            document.getElementById('modal-timeline').textContent = project.timeline;
+            document.getElementById('modal-title').textContent = project.title;
+            document.getElementById('modal-client').textContent = project.client;
+            document.getElementById('modal-pmc').textContent = project.pmc;
+            document.getElementById('modal-contractor').textContent = project.contractor;
+            document.getElementById('modal-description').textContent = project.description;
+
+            const waText = encodeURIComponent(`Hello Jena Enterprises, I viewed your project "${project.title}" (Client: ${project.client}, PMC: ${project.pmc}) and would like to enquire about a similar construction/MEP project.`);
+            document.getElementById('modal-whatsapp-btn').href = `https://wa.me/919542523136?text=${waText}`;
+
+            document.getElementById('modal-enquire-btn').onclick = () => {
+                closeProjectModal();
+                selectServiceAndScroll(project.serviceMatch);
+            };
+
+            projectModal.classList.remove('hidden');
+            projectModal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeProjectModal() {
+            projectModal.classList.add('hidden');
+            projectModal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        projectModal.addEventListener('click', (e) => {
+            if (e.target === projectModal) closeProjectModal();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !projectModal.classList.contains('hidden')) {
+                closeProjectModal();
+            }
+        });
+
+        // Customer Enquiry Form Handling (WhatsApp & Email - 100% Client-Side, Free)
+        const enquiryForm = document.getElementById('enquiry-form');
+        const feedbackBox = document.getElementById('form-feedback');
+        const whatsappSubmitBtn = document.getElementById('submit-whatsapp-btn');
+
+        function showFeedback(type, message) {
+            feedbackBox.classList.remove('hidden', 'bg-red-50', 'text-red-700', 'border-red-200', 'bg-emerald-50', 'text-emerald-800', 'border-emerald-200');
+            if (type === 'error') {
+                feedbackBox.classList.add('bg-red-50', 'text-red-700', 'border-red-200');
+            } else {
+                feedbackBox.classList.add('bg-emerald-50', 'text-emerald-800', 'border-emerald-200');
+            }
+            feedbackBox.innerHTML = message;
+        }
+
+        function getValidatedFormData() {
+            const name = document.getElementById('client-name').value.trim();
+            const phone = document.getElementById('client-phone').value.trim();
+            const email = document.getElementById('client-email').value.trim();
+            const service = document.getElementById('client-service').value;
+            const location = document.getElementById('client-location').value.trim() || 'Hyderabad';
+            const message = document.getElementById('client-message').value.trim();
+
+            if (!name || !phone || !message) {
+                showFeedback('error', '<i class="fa-solid fa-circle-exclamation mr-2"></i>Please enter your <strong>Full Name</strong>, <strong>Phone Number</strong>, and <strong>Project Details</strong>.');
+                return null;
+            }
+            return { name, phone, email, service, location, message };
+        }
+
+        // Send Enquiry Directly via WhatsApp (+919542523136)
+        whatsappSubmitBtn.addEventListener('click', () => {
+            const data = getValidatedFormData();
+            if (!data) return;
+
+            const waMessage = 
+`*New Project Enquiry – Jena Enterprises*
+----------------------------------
+*Name:* ${data.name}
+*Phone:* ${data.phone}
+${data.email ? `*Email:* ${data.email}\n` : ''}*Service Required:* ${data.service}
+*Site Location:* ${data.location}
+*Project Details:* ${data.message}`;
+
+            const whatsappUrl = `https://wa.me/919542523136?text=${encodeURIComponent(waMessage)}`;
+            showFeedback('success', '<i class="fa-brands fa-whatsapp mr-2 text-lg"></i>Opening WhatsApp to send your enquiry directly to <strong>Jena Enterprises (+91 95425 23136)</strong>...');
+            window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+        });
+
+        // Send Enquiry via Email Client (enterprisesjj33@gmail.com)
+        enquiryForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const data = getValidatedFormData();
+            if (!data) return;
+
+            const subject = encodeURIComponent(`Construction Enquiry: ${data.service} – ${data.name}`);
+            const body = encodeURIComponent(
+`Dear Jena Enterprises – Engineers & Contractors,
+
+I would like to request a consultation/estimate for the following project:
+
+Full Name: ${data.name}
+Phone Number: ${data.phone}
+Email Address: ${data.email || 'Not Provided'}
+Service Required: ${data.service}
+Project Site Location: ${data.location}
+
+Project Details:
+${data.message}
+
+Best regards,
+${data.name}`
+            );
+
+            showFeedback('success', '<i class="fa-solid fa-circle-check mr-2"></i>Thank you, <strong>' + data.name + '</strong>! Your email enquiry has been prepared for <strong>enterprisesjj33@gmail.com</strong>. You can also click "Send via WhatsApp" for immediate response.');
+            window.location.href = `mailto:enterprisesjj33@gmail.com?subject=${subject}&body=${body}`;
+        });
+    </script>
+</body>
+</html>
